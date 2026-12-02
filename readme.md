@@ -16,10 +16,13 @@
 * **Catálogo jerárquico de servicios y paquetes:** 
 * **Suite de pruebas automatizadas:**
 ---
+## Cómo utilizar el proyecto
+Requisitos previos
+Tener instalado Node.js (versión 16 o superior).
 
 ## Estructura del proyecto
 
-El código está separado en dos capas principales: `estructuras/` (piezas genéricas de memoria) y `dominio/` (reglas de negocio de la clínica)[cite: 2].
+El código está separado en dos capas principales: `estructuras/` (piezas genéricas de memoria) y `dominio/` (reglas de negocio de la clínica)
 
 ```text
 patitas-motor/
@@ -45,6 +48,3 @@ patitas-motor/
 ├── bitacora.md                 # Trazas, mediciones de rendimiento y análisis técnico
 └── readme.md                   # Documentación del producto
 
-##Cómo utilizar el proyecto
-Requisitos previos
-Tener instalado Node.js (versión 16 o superior).
